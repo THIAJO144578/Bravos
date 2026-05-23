@@ -1,0 +1,6 @@
+{
+  "name": "Grupo Bravos Landing Page",
+  "description": "Premium landing page for Grupo Bravos, a paid traffic agency for delivery restaurants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
